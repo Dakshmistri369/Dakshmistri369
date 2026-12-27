@@ -1,0 +1,197 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="850" height="250" viewBox="0 0 850 250" role="img" aria-label="Daksh Mistri — Full-Stack Developer, AI and Security Builder">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b1120"/>
+      <stop offset="50%" stop-color="#0d1526"/>
+      <stop offset="100%" stop-color="#09191f"/>
+    </linearGradient>
+    <linearGradient id="borderGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#22d3ee" stop-opacity="0.7"/>
+      <stop offset="50%" stop-color="#818cf8" stop-opacity="0.5"/>
+      <stop offset="100%" stop-color="#34d399" stop-opacity="0.7"/>
+    </linearGradient>
+    <linearGradient id="nameGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#e2e8f0"/>
+      <stop offset="45%" stop-color="#7dd3fc"/>
+      <stop offset="100%" stop-color="#34d399"/>
+    </linearGradient>
+    <linearGradient id="sheenGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#22d3ee" stop-opacity="0.09"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="orbCyan" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#22d3ee" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#22d3ee" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="orbViolet" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#818cf8" stop-opacity="0.24"/>
+      <stop offset="100%" stop-color="#818cf8" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="orbMint" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#34d399" stop-opacity="0.2"/>
+      <stop offset="100%" stop-color="#34d399" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="dotGrid" width="26" height="26" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#38bdf8" fill-opacity="0.14"/>
+    </pattern>
+    <clipPath id="cardClip">
+      <rect x="2" y="2" width="846" height="246" rx="16"/>
+    </clipPath>
+    <filter id="glow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="3" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <style>
+      .mono { font-family: ui-monospace, SFMono-Regular, 'JetBrains Mono', 'Fira Code', Menlo, Monaco, Consolas, monospace; }
+      .sans { font-family: 'Segoe UI', system-ui, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif; }
+      @keyframes floatA {
+        0%, 100% { transform: translateY(0px); }
+        50% { transform: translateY(-8px); }
+      }
+      @keyframes floatB {
+        0%, 100% { transform: translateY(0px); }
+        50% { transform: translateY(7px); }
+      }
+      @keyframes orbDrift {
+        0%, 100% { transform: translate(0px, 0px) scale(1); }
+        50% { transform: translate(18px, -12px) scale(1.08); }
+      }
+      @keyframes pulseDot {
+        0%, 100% { opacity: 1; transform: scale(1); }
+        50% { opacity: 0.45; transform: scale(1.35); }
+      }
+      @keyframes sweep {
+        0% { transform: translateX(-280px); }
+        100% { transform: translateX(1020px); }
+      }
+      @keyframes line1 {
+        0%, 2% { opacity: 0; }
+        5%, 22% { opacity: 1; }
+        25%, 100% { opacity: 0; }
+      }
+      @keyframes line2 {
+        0%, 25% { opacity: 0; }
+        28%, 47% { opacity: 1; }
+        50%, 100% { opacity: 0; }
+      }
+      @keyframes line3 {
+        0%, 50% { opacity: 0; }
+        53%, 72% { opacity: 1; }
+        75%, 100% { opacity: 0; }
+      }
+      @keyframes line4 {
+        0%, 75% { opacity: 0; }
+        78%, 96% { opacity: 1; }
+        99%, 100% { opacity: 0; }
+      }
+      @keyframes blink {
+        0%, 49% { opacity: 1; }
+        50%, 100% { opacity: 0; }
+      }
+      @keyframes spinSlow {
+        from { transform: rotate(0deg); }
+        to { transform: rotate(360deg); }
+      }
+      .orb1 { animation: orbDrift 11s ease-in-out infinite; transform-origin: 180px 80px; }
+      .orb2 { animation: orbDrift 14s ease-in-out infinite reverse; transform-origin: 700px 60px; }
+      .orb3 { animation: orbDrift 12s ease-in-out infinite; transform-origin: 620px 210px; }
+      .chip1 { animation: floatA 4.6s ease-in-out infinite; }
+      .chip2 { animation: floatB 5.2s ease-in-out infinite; }
+      .chip3 { animation: floatA 5.8s ease-in-out infinite 0.6s; }
+      .chip4 { animation: floatB 4.2s ease-in-out infinite 0.4s; }
+      .pulse { animation: pulseDot 2.1s ease-in-out infinite; transform-box: fill-box; transform-origin: center; }
+      .sheen { animation: sweep 7.5s linear infinite; }
+      .t1 { animation: line1 16s ease-in-out infinite; }
+      .t2 { animation: line2 16s ease-in-out infinite; }
+      .t3 { animation: line3 16s ease-in-out infinite; }
+      .t4 { animation: line4 16s ease-in-out infinite; }
+      .cursor { animation: blink 1s step-end infinite; }
+      .ring-rot { animation: spinSlow 24s linear infinite; transform-origin: 722px 136px; }
+    </style>
+  </defs>
+
+  <g clip-path="url(#cardClip)">
+    <!-- Background -->
+    <rect x="0" y="0" width="850" height="250" fill="url(#bgGrad)"/>
+    <rect x="0" y="0" width="850" height="250" fill="url(#dotGrid)"/>
+
+    <!-- Ambient glowing orbs -->
+    <circle class="orb1" cx="170" cy="70" r="150" fill="url(#orbCyan)"/>
+    <circle class="orb2" cx="720" cy="65" r="160" fill="url(#orbViolet)"/>
+    <circle class="orb3" cx="620" cy="220" r="130" fill="url(#orbMint)"/>
+
+    <!-- Diagonal light sheen -->
+    <g class="sheen">
+      <polygon points="0,0 160,0 90,250 -70,250" fill="url(#sheenGrad)"/>
+    </g>
+
+    <!-- Top terminal chrome bar -->
+    <line x1="2" y1="42" x2="848" y2="42" stroke="#1e293b" stroke-width="1"/>
+    <circle cx="28" cy="22" r="5" fill="#ff5f56"/>
+    <circle cx="46" cy="22" r="5" fill="#ffbd2e"/>
+    <circle cx="64" cy="22" r="5" fill="#27c93f"/>
+    <text x="86" y="26" fill="#64748b" font-size="11.5" class="mono">daksh@github:~/profile — zsh</text>
+
+    <!-- Live availability badge -->
+    <rect x="618" y="11" width="212" height="22" rx="11" fill="#0f2420" stroke="#34d399" stroke-opacity="0.45" stroke-width="1"/>
+    <circle class="pulse" cx="634" cy="22" r="3.5" fill="#34d399" filter="url(#glow)"/>
+    <text x="646" y="26" fill="#6ee7b7" font-size="10.2" font-weight="600" letter-spacing="0.6" class="mono">OPEN TO COLLAB &amp; ROLES</text>
+
+    <!-- Right-side orbital developer graphic -->
+    <g class="ring-rot">
+      <circle cx="722" cy="136" r="68" fill="none" stroke="#22d3ee" stroke-opacity="0.2" stroke-width="1" stroke-dasharray="6 6"/>
+      <circle cx="722" cy="68" r="3.5" fill="#22d3ee" filter="url(#glow)"/>
+      <circle cx="790" cy="136" r="2.8" fill="#818cf8" filter="url(#glow)"/>
+      <circle cx="654" cy="136" r="2.8" fill="#34d399" filter="url(#glow)"/>
+    </g>
+    <circle cx="722" cy="136" r="46" fill="#0f172a" fill-opacity="0.7" stroke="#334155" stroke-width="1"/>
+    <text x="722" y="132" text-anchor="middle" fill="#22d3ee" font-size="22" font-weight="700" class="mono">&lt;/&gt;</text>
+    <text x="722" y="152" text-anchor="middle" fill="#94a3b8" font-size="9.5" letter-spacing="1.2" class="mono">BUILD · SHIP</text>
+
+    <!-- Floating micro tech chips -->
+    <g class="chip1">
+      <rect x="615" y="76" width="54" height="22" rx="6" fill="#111d33" stroke="#38bdf8" stroke-opacity="0.5"/>
+      <text x="642" y="91" text-anchor="middle" fill="#7dd3fc" font-size="10.5" font-weight="600" class="mono">PY · AI</text>
+    </g>
+    <g class="chip2">
+      <rect x="760" y="74" width="56" height="22" rx="6" fill="#111d33" stroke="#818cf8" stroke-opacity="0.5"/>
+      <text x="788" y="89" text-anchor="middle" fill="#c7d2fe" font-size="10.5" font-weight="600" class="mono">TS · 3D</text>
+    </g>
+    <g class="chip3">
+      <rect x="612" y="176" width="52" height="22" rx="6" fill="#0d2320" stroke="#34d399" stroke-opacity="0.5"/>
+      <text x="638" y="191" text-anchor="middle" fill="#6ee7b7" font-size="10.5" font-weight="600" class="mono">RAG</text>
+    </g>
+    <g class="chip4">
+      <rect x="762" y="178" width="60" height="22" rx="6" fill="#1f1730" stroke="#f472b6" stroke-opacity="0.45"/>
+      <text x="792" y="193" text-anchor="middle" fill="#fbcfe8" font-size="10.5" font-weight="600" class="mono">SecOps</text>
+    </g>
+
+    <!-- Main Greeting & Name -->
+    <text x="40" y="82" fill="#38bdf8" font-size="13" font-weight="600" letter-spacing="1.8" class="mono">// HELLO, WORLD — I'M</text>
+    <text x="38" y="132" fill="url(#nameGrad)" font-size="48" font-weight="800" letter-spacing="-1" class="sans">Daksh Mistri</text>
+
+    <!-- Animated Cycling Role Line -->
+    <rect x="40" y="150" width="490" height="34" rx="8" fill="#0f172a" fill-opacity="0.72" stroke="#1e293b" stroke-width="1"/>
+    <text x="54" y="172" fill="#34d399" font-size="14" font-weight="700" class="mono">&gt;</text>
+    <text x="72" y="172" fill="#e2e8f0" font-size="13.5" class="mono t1">Full-Stack Developer · AI &amp; Security Builder</text>
+    <text x="72" y="172" fill="#7dd3fc" font-size="13.5" class="mono t2">Creator of AgentGuard AI &amp; Kisaan Mitra AI</text>
+    <text x="72" y="172" fill="#a7f3d0" font-size="13.5" class="mono t3">React · TypeScript · Three.js · Python · FastAPI</text>
+    <text x="72" y="172" fill="#c7d2fe" font-size="13.5" class="mono t4">Shipping Interactive WebGL &amp; Multilingual RAG</text>
+    <rect class="cursor" x="506" y="159" width="8" height="16" rx="1" fill="#22d3ee"/>
+
+    <!-- Bottom metadata bar -->
+    <text x="40" y="216" fill="#94a3b8" font-size="12" class="mono">
+      <tspan fill="#22d3ee">loc:</tspan> Mehsana, Gujarat, IN (UTC+05:30)   <tspan fill="#334155">|</tspan>   <tspan fill="#34d399">focus:</tspan> AI Agents · AppSec · 3D Web
+    </text>
+
+    <!-- Animated bottom energy line -->
+    <rect x="0" y="246" width="850" height="4" fill="url(#borderGrad)" opacity="0.85"/>
+  </g>
+
+  <!-- Outer card border -->
+  <rect x="1.5" y="1.5" width="847" height="247" rx="16" fill="none" stroke="url(#borderGrad)" stroke-width="1.5"/>
+</svg>

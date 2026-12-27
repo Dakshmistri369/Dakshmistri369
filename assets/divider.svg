@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="850" height="16" viewBox="0 0 850 16" role="img" aria-hidden="true">
+  <defs>
+    <linearGradient id="track" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0d1117" stop-opacity="0"/>
+      <stop offset="15%" stop-color="#1e293b"/>
+      <stop offset="85%" stop-color="#1e293b"/>
+      <stop offset="100%" stop-color="#0d1117" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="pulseBar" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#22d3ee" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#22d3ee" stop-opacity="1"/>
+      <stop offset="100%" stop-color="#34d399" stop-opacity="0"/>
+    </linearGradient>
+    <style>
+      @keyframes slide {
+        0% { transform: translateX(-220px); }
+        100% { transform: translateX(870px); }
+      }
+      .glow-line { animation: slide 3.6s ease-in-out infinite; }
+    </style>
+  </defs>
+  <rect x="0" y="7" width="850" height="2" rx="1" fill="url(#track)"/>
+  <rect class="glow-line" x="0" y="6.5" width="220" height="3" rx="1.5" fill="url(#pulseBar)"/>
+</svg>

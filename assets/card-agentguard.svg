@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="412" height="142" viewBox="0 0 412 142" role="img" aria-label="AgentGuard AI — Multi-Engine Security Auditor">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0d1424"/>
+      <stop offset="100%" stop-color="#0d1117"/>
+    </linearGradient>
+    <style>
+      .mono { font-family: ui-monospace, SFMono-Regular, 'JetBrains Mono', Menlo, monospace; }
+      .sans { font-family: 'Segoe UI', system-ui, -apple-system, sans-serif; }
+      @keyframes pulse { 0%,100%{opacity:1;} 50%{opacity:0.35;} }
+      .live { animation: pulse 2s ease-in-out infinite; }
+    </style>
+  </defs>
+  <rect x="1" y="1" width="410" height="140" rx="12" fill="url(#bg)" stroke="#1e3a5f" stroke-width="1.4"/>
+  <rect x="1" y="1" width="410" height="3.5" rx="2" fill="#22d3ee"/>
+
+  <!-- Shield Icon -->
+  <path d="M26 24 L36 28 V36 C36 42 31.5 46.5 26 48 C20.5 46.5 16 42 16 36 V28 Z" fill="#0c2a3a" stroke="#22d3ee" stroke-width="1.5"/>
+  <path d="M22.5 36 L25 38.5 L30 33" fill="none" stroke="#22d3ee" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <text x="46" y="39" fill="#f1f5f9" font-size="15.5" font-weight="700" class="sans">AgentGuard AI</text>
+  <rect x="316" y="22" width="78" height="20" rx="10" fill="#0f2420" stroke="#34d399" stroke-opacity="0.5"/>
+  <circle class="live" cx="328" cy="32" r="3" fill="#34d399"/>
+  <text x="336" y="36" fill="#6ee7b7" font-size="9.5" font-weight="700" class="mono">LIVE ↗</text>
+
+  <text x="20" y="69" fill="#94a3b8" font-size="11.8" class="sans">Multi-engine GitHub security auditor for AI &amp; human</text>
+  <text x="20" y="86" fill="#94a3b8" font-size="11.8" class="sans">code using Semgrep, Bandit, OSV &amp; LangGraph.</text>
+
+  <g class="mono" font-size="10">
+    <rect x="20" y="106" width="60" height="20" rx="5" fill="#132238" stroke="#38bdf8" stroke-opacity="0.4"/>
+    <text x="50" y="119.5" text-anchor="middle" fill="#7dd3fc">FastAPI</text>
+    <rect x="86" y="106" width="68" height="20" rx="5" fill="#132238" stroke="#38bdf8" stroke-opacity="0.4"/>
+    <text x="120" y="119.5" text-anchor="middle" fill="#7dd3fc">LangGraph</text>
+    <rect x="160" y="106" width="62" height="20" rx="5" fill="#132238" stroke="#38bdf8" stroke-opacity="0.4"/>
+    <text x="191" y="119.5" text-anchor="middle" fill="#7dd3fc">Semgrep</text>
+    <rect x="228" y="106" width="64" height="20" rx="5" fill="#132238" stroke="#34d399" stroke-opacity="0.4"/>
+    <text x="260" y="119.5" text-anchor="middle" fill="#6ee7b7">Supabase</text>
+  </g>
+</svg>

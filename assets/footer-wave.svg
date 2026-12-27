@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="850" height="110" viewBox="0 0 850 110" role="img" aria-label="Animated wave footer">
+  <defs>
+    <linearGradient id="waveGrad1" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0ea5e9" stop-opacity="0.32"/>
+      <stop offset="50%" stop-color="#6366f1" stop-opacity="0.36"/>
+      <stop offset="100%" stop-color="#10b981" stop-opacity="0.32"/>
+    </linearGradient>
+    <linearGradient id="waveGrad2" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#22d3ee" stop-opacity="0.45"/>
+      <stop offset="50%" stop-color="#818cf8" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#34d399" stop-opacity="0.45"/>
+    </linearGradient>
+    <clipPath id="footClip">
+      <rect x="0" y="0" width="850" height="110" rx="14"/>
+    </clipPath>
+    <style>
+      .mono { font-family: ui-monospace, SFMono-Regular, 'JetBrains Mono', Menlo, monospace; }
+      @keyframes waveShift1 {
+        0% { transform: translateX(0px); }
+        100% { transform: translateX(-850px); }
+      }
+      @keyframes waveShift2 {
+        0% { transform: translateX(-850px); }
+        100% { transform: translateX(0px); }
+      }
+      .w1 { animation: waveShift1 11s linear infinite; }
+      .w2 { animation: waveShift2 14s linear infinite; }
+    </style>
+  </defs>
+  <g clip-path="url(#footClip)">
+    <rect width="850" height="110" fill="transparent"/>
+    <g class="w1">
+      <path d="M0,46 Q212,10 425,46 T850,46 T1275,46 T1700,46 L1700,110 L0,110 Z" fill="url(#waveGrad1)"/>
+    </g>
+    <g class="w2">
+      <path d="M0,62 Q212,92 425,62 T850,62 T1275,62 T1700,62 L1700,110 L0,110 Z" fill="url(#waveGrad2)"/>
+    </g>
+    <text x="425" y="92" text-anchor="middle" fill="#e2e8f0" font-size="12" font-weight="600" letter-spacing="0.8" class="mono">Thanks for stopping by · Star a repo if it inspired you ★</text>
+  </g>
+</svg>

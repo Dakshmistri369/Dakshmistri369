@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="850" height="224" viewBox="0 0 850 224" role="img" aria-label="daksh.config.json terminal profile card">
+  <defs>
+    <linearGradient id="termBg" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#0d1117"/>
+      <stop offset="100%" stop-color="#0a0f1c"/>
+    </linearGradient>
+    <style>
+      .mono { font-family: ui-monospace, SFMono-Regular, 'JetBrains Mono', 'Fira Code', Menlo, Monaco, Consolas, monospace; font-size: 12.8px; }
+      @keyframes blink { 0%, 49% { opacity: 1; } 50%, 100% { opacity: 0; } }
+      .cur { animation: blink 1s step-end infinite; }
+    </style>
+  </defs>
+  <rect x="1" y="1" width="848" height="222" rx="12" fill="url(#termBg)" stroke="#30363d" stroke-width="1.5"/>
+  <line x1="1" y1="34" x2="849" y2="34" stroke="#21262d" stroke-width="1"/>
+  <circle cx="22" cy="17.5" r="5" fill="#ff5f56"/>
+  <circle cx="38" cy="17.5" r="5" fill="#ffbd2e"/>
+  <circle cx="54" cy="17.5" r="5" fill="#27c93f"/>
+  <text x="74" y="21.5" fill="#7d8590" class="mono" font-size="11.5">cat daksh.config.json</text>
+
+  <g class="mono">
+    <text x="24" y="60" fill="#7d8590">{</text>
+    <text x="44" y="80"><tspan fill="#79c0ff">"name"</tspan><tspan fill="#e6edf3">: </tspan><tspan fill="#a5d6ff">"Daksh Mistri"</tspan><tspan fill="#7d8590">,</tspan></text>
+    <text x="44" y="100"><tspan fill="#79c0ff">"handle"</tspan><tspan fill="#e6edf3">: </tspan><tspan fill="#a5d6ff">"@Dakshmistri369"</tspan><tspan fill="#7d8590">,</tspan></text>
+    <text x="44" y="120"><tspan fill="#79c0ff">"location"</tspan><tspan fill="#e6edf3">: </tspan><tspan fill="#a5d6ff">"Mehsana, Gujarat, India (IST)"</tspan><tspan fill="#7d8590">,</tspan></text>
+    <text x="44" y="140"><tspan fill="#79c0ff">"specialties"</tspan><tspan fill="#e6edf3">: [</tspan><tspan fill="#7ee787">"AI Security"</tspan><tspan fill="#7d8590">, </tspan><tspan fill="#7ee787">"Multilingual RAG"</tspan><tspan fill="#7d8590">, </tspan><tspan fill="#7ee787">"3D WebGL"</tspan><tspan fill="#7d8590">, </tspan><tspan fill="#7ee787">"Full-Stack SaaS"</tspan><tspan fill="#e6edf3">]</tspan><tspan fill="#7d8590">,</tspan></text>
+    <text x="44" y="160"><tspan fill="#79c0ff">"flagship"</tspan><tspan fill="#e6edf3">: </tspan><tspan fill="#a5d6ff">"AgentGuard AI (Semgrep · Bandit · OSV · LangGraph)"</tspan><tspan fill="#7d8590">,</tspan></text>
+    <text x="44" y="180"><tspan fill="#79c0ff">"status"</tspan><tspan fill="#e6edf3">: </tspan><tspan fill="#34d399">"Building real-world AI apps &amp; open to exciting roles 🚀"</tspan></text>
+    <text x="24" y="200" fill="#7d8590">}</text>
+  </g>
+  <rect class="cur" x="42" y="190" width="8" height="13" rx="1" fill="#22d3ee"/>
+</svg>
