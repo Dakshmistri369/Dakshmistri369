@@ -30,38 +30,38 @@
   <line x1="24" y1="46" x2="396" y2="46" stroke="#21262d" stroke-width="1"/>
 
   <g clip-path="url(#stackClip)">
-    <rect x="24.0" y="58" width="164.9" height="10" fill="#38bdf8"/>
-    <rect x="188.9" y="58" width="72.4" height="10" fill="#3178c6"/>
-    <rect x="261.3" y="58" width="47.7" height="10" fill="#f1e05a"/>
-    <rect x="309.0" y="58" width="44.0" height="10" fill="#a78bfa"/>
-    <rect x="353.0" y="58" width="28.7" height="10" fill="#f97316"/>
-    <rect x="381.7" y="58" width="14.3" height="10" fill="#41b883"/>
+    <rect x="24.0" y="58" width="160.4" height="10" fill="#38bdf8"/>
+    <rect x="184.4" y="58" width="78.1" height="10" fill="#3178c6"/>
+    <rect x="262.5" y="58" width="46.7" height="10" fill="#f1e05a"/>
+    <rect x="309.2" y="58" width="45.1" height="10" fill="#a78bfa"/>
+    <rect x="354.3" y="58" width="27.8" height="10" fill="#f97316"/>
+    <rect x="382.1" y="58" width="13.8" height="10" fill="#41b883"/>
   </g>
 
   <g class="mono" font-size="11.5">
     <text x="24" y="92" fill="#e2e8f0">Python</text>
     <rect x="118" y="83" width="222" height="8" rx="4" fill="#1e293b"/>
-    <rect class="bar" x="118" y="83" width="164" height="8" rx="4" fill="#38bdf8"/>
-    <text x="396" y="92" text-anchor="end" fill="#7dd3fc" font-weight="700">44.1%</text>
+    <rect class="bar" x="118" y="83" width="160" height="8" rx="4" fill="#38bdf8"/>
+    <text x="396" y="92" text-anchor="end" fill="#7dd3fc" font-weight="700">43.0%</text>
     <text x="24" y="114" fill="#e2e8f0">TypeScript</text>
     <rect x="118" y="105" width="222" height="8" rx="4" fill="#1e293b"/>
-    <rect class="bar" x="118" y="105" width="72" height="8" rx="4" fill="#3178c6"/>
-    <text x="396" y="114" text-anchor="end" fill="#93c5fd" font-weight="700">19.4%</text>
+    <rect class="bar" x="118" y="105" width="78" height="8" rx="4" fill="#3178c6"/>
+    <text x="396" y="114" text-anchor="end" fill="#93c5fd" font-weight="700">20.9%</text>
     <text x="24" y="136" fill="#e2e8f0">JavaScript</text>
     <rect x="118" y="127" width="222" height="8" rx="4" fill="#1e293b"/>
-    <rect class="bar" x="118" y="127" width="47" height="8" rx="4" fill="#f1e05a"/>
-    <text x="396" y="136" text-anchor="end" fill="#fde047" font-weight="700">12.8%</text>
+    <rect class="bar" x="118" y="127" width="46" height="8" rx="4" fill="#f1e05a"/>
+    <text x="396" y="136" text-anchor="end" fill="#fde047" font-weight="700">12.5%</text>
     <text x="24" y="158" fill="#e2e8f0">CSS</text>
     <rect x="118" y="149" width="222" height="8" rx="4" fill="#1e293b"/>
-    <rect class="bar" x="118" y="149" width="44" height="8" rx="4" fill="#a78bfa"/>
-    <text x="396" y="158" text-anchor="end" fill="#c4b5fd" font-weight="700">11.8%</text>
+    <rect class="bar" x="118" y="149" width="45" height="8" rx="4" fill="#a78bfa"/>
+    <text x="396" y="158" text-anchor="end" fill="#c4b5fd" font-weight="700">12.1%</text>
     <text x="24" y="180" fill="#e2e8f0">HTML</text>
     <rect x="118" y="171" width="222" height="8" rx="4" fill="#1e293b"/>
-    <rect class="bar" x="118" y="171" width="29" height="8" rx="4" fill="#f97316"/>
-    <text x="396" y="180" text-anchor="end" fill="#fdba74" font-weight="700">7.7%</text>
+    <rect class="bar" x="118" y="171" width="28" height="8" rx="4" fill="#f97316"/>
+    <text x="396" y="180" text-anchor="end" fill="#fdba74" font-weight="700">7.5%</text>
     <text x="24" y="200" fill="#e2e8f0">Vue</text>
     <rect x="118" y="191" width="222" height="8" rx="4" fill="#1e293b"/>
     <rect class="bar" x="118" y="191" width="14" height="8" rx="4" fill="#41b883"/>
-    <text x="396" y="200" text-anchor="end" fill="#6ee7b7" font-weight="700">3.8%</text>
+    <text x="396" y="200" text-anchor="end" fill="#6ee7b7" font-weight="700">3.7%</text>
   </g>
 </svg>
