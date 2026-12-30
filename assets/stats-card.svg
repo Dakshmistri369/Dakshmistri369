@@ -13,7 +13,7 @@
       .sans { font-family: 'Segoe UI', system-ui, -apple-system, sans-serif; }
       @keyframes drawRing {
         from { stroke-dashoffset: 226.0; }
-        to { stroke-dashoffset: 49.5; }
+        to { stroke-dashoffset: 47.1; }
       }
       @keyframes pulse {
         0%, 100% { opacity: 1; }
@@ -38,7 +38,7 @@
 
     <circle cx="30" cy="100" r="4" fill="#38bdf8"/>
     <text x="44" y="104" fill="#94a3b8">Public Repos</text>
-    <text x="236" y="104" text-anchor="end" fill="#f8fafc" font-weight="700">18</text>
+    <text x="236" y="104" text-anchor="end" fill="#f8fafc" font-weight="700">19</text>
 
     <circle cx="30" cy="128" r="4" fill="#a78bfa"/>
     <text x="44" y="132" fill="#94a3b8">Total Forks</text>
@@ -50,15 +50,15 @@
 
     <circle cx="30" cy="184" r="4" fill="#34d399"/>
     <text x="44" y="188" fill="#94a3b8">Shipped Apps</text>
-    <text x="236" y="188" text-anchor="end" fill="#34d399" font-weight="700">9 Live</text>
+    <text x="236" y="188" text-anchor="end" fill="#34d399" font-weight="700">10 Live</text>
   </g>
 
   <g transform="translate(328, 126)">
     <circle cx="0" cy="0" r="46" fill="#0b1220" stroke="#1e293b" stroke-width="1"/>
     <circle cx="0" cy="0" r="36" fill="none" stroke="#1e293b" stroke-width="7"/>
     <circle class="ring" cx="0" cy="0" r="36" fill="none" stroke="url(#ringGrad)" stroke-width="7" stroke-linecap="round"
-            stroke-dasharray="226.0" stroke-dashoffset="49.5" transform="rotate(-90)"/>
-    <text x="0" y="3" text-anchor="middle" fill="#e2e8f0" font-size="15.5" font-weight="800" class="sans">285+</text>
+            stroke-dasharray="226.0" stroke-dashoffset="47.1" transform="rotate(-90)"/>
+    <text x="0" y="3" text-anchor="middle" fill="#e2e8f0" font-size="15.5" font-weight="800" class="sans">289+</text>
     <text x="0" y="17" text-anchor="middle" fill="#7dd3fc" font-size="8" font-weight="600" letter-spacing="0.5" class="mono">CONTRIBS</text>
   </g>
 </svg>
